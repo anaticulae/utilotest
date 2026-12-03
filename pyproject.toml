@@ -89,8 +89,3 @@ include = [
 exclude = [
     "tests*",
 ]
-
-[tool.setuptools.package-data]
-viewvisitor = [
-    "fuchs/*",
-]
