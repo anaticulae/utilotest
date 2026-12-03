@@ -1,3 +1,10 @@
+[build-system]
+requires = [
+    "setuptools>=84.2.1",
+    "wheel>=0.48.0",
+]
+build-backend = "setuptools.build_meta"
+
 [project]
 name = "utilotest"
 version = "1.1.1"
@@ -7,16 +14,17 @@ authors = [
     { name = "Helmut Konrad Schewe", email = "helmutus@outlook.com" },
 ]
 dependencies = [
-    "configos>=1.0.4,<2.0.0",
-    "pytest>=9.1.1,<10.0.0",
+    "configos>=1.2.2,<2.0.0",
+    "pytest>=9.2.0,<10.0.0",
     "resinf>=1.0.4,<2.0.0",
-    "utilo>=2.110.1,<3.0.0",
+    "utilo>=2.112.3,<3.0.0",
 ]
 keywords = []
 classifiers = [
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
 ]
 license = "MIT"
 license-files = [
@@ -32,21 +40,14 @@ collect_trace = "utilotest.cli.tracer:main"
 
 [project.optional-dependencies]
 dev = [
-    "hoverpower>=1.6.1,<2.0.0",
+    "hoverpower>=1.8.1,<2.0.0",
     "pytest_localserver==0.10.0",
-    "selenium==4.47.0",
+    "selenium==4.54.0",
 ]
 
 [project.urls]
 Homepage = "https://github.com/anaticulae/utilotest"
 Repository = "https://github.com/anaticulae/utilotest"
-
-[build-system]
-requires = [
-    "setuptools>=83.0.0",
-    "wheel>=0.47.0",
-]
-build-backend = "setuptools.build_meta"
 
 [tool.semantic_release]
 version_toml = [
@@ -61,21 +62,20 @@ output_format = "md"
 changelog_file = "CHANGELOG"
 
 [tool.semantic_release.commit_parser_options]
-patch_tags = [
+allowed_tags = [
     "build",
     "chore",
     "ci",
     "deps",
     "docs",
+    "feat",
     "fix",
     "perf",
     "refactor",
     "style",
     "test",
 ]
-minor_tags = [
-    "feat",
-]
+default_bump_level = 2
 
 [tool.setuptools.packages.find]
 where = [
@@ -88,9 +88,4 @@ include = [
 ]
 exclude = [
     "tests*",
-]
-
-[tool.setuptools.package-data]
-viewvisitor = [
-    "fuchs/*",
 ]

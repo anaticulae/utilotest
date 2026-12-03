@@ -12,6 +12,8 @@ import os
 import utilo
 
 import utilotest
+from viewvisitor.fixture import base_url
+from viewvisitor.fixture import driver
 from viewvisitor.fixture import selenium_driver  # pylint:disable=W0611
 
 sdriver = selenium_driver
