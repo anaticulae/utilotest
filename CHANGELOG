@@ -1,6 +1,31 @@
 # CHANGELOG
 
 
+## v1.2.0 (2026-12-03)
+
+### Chores
+
+- **docker**: Upgrade docker base images
+  ([`1e8beea`](https://github.com/anaticulae/utilotest/commit/1e8beeab43cd1e8f1fddffd63912ac0fd3713432))
+
+- **make**: Format code
+  ([`972e18a`](https://github.com/anaticulae/utilotest/commit/972e18ad7009de474a858b0583b21fd353389bfb))
+
+- **pyproject**: Reduce lib size
+  ([`5e06c33`](https://github.com/anaticulae/utilotest/commit/5e06c331122f2164aae66e7ff236d515c86114c6))
+
+- **pyproject**: Release on every commit
+  ([`0ac79a2`](https://github.com/anaticulae/utilotest/commit/0ac79a2ecfa1dd020d37ab5be037a5caf241d7bd))
+
+- **requirements**: Upgrade pyproject.toml
+  ([`e7162b8`](https://github.com/anaticulae/utilotest/commit/e7162b8a8d725f9ea43ba70f381c2fef098b5387))
+
+### Features
+
+- **fixture**: Add selenium driver for linux
+  ([`e71e390`](https://github.com/anaticulae/utilotest/commit/e71e39023dbdb431ba3cd60be55c5a1ef43ed81e))
+
+
 ## v1.1.1 (2026-08-22)
 
 ### Bug Fixes
@@ -101,6 +126,11 @@
 
 - **install**: Make install command setup.py independent
   ([`eaa2e67`](https://github.com/anaticulae/utilotest/commit/eaa2e67a6c6562c453fd81e1766b767d30c2b56e))
+
+### Deps
+
+- **dependabot**: Bump the all-dependencies group across 1 directory with 6 updates
+  ([`6bac2c2`](https://github.com/anaticulae/utilotest/commit/6bac2c2100d4fe4a856568629c3907c3f25ce358))
 
 
 ## v1.0.2 (2026-05-01)
